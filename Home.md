@@ -12,20 +12,45 @@
  * 画面レイアウト
 * raw/aurora.mp4
  * 動画ファイル
+* raw/beethoven.mp4
+ * 音声ファイル
 
 
 ## プロジェクト内のファイル名の制約
+* Android Studioでは規制緩和されているようだが、Eclipse環境との互換性を考えると、以下のルールに従うべき
 
+#### ファイル名に使って良いのは…
+* 半角英字（小文字）
+* 半角数字
+* _（アンダーバー）
+* .（ドット）
+
+#### 先頭にして良いのは…
+* 半角英字（小文字）
 
 ## Androidで再生可能なファイル形式
+* 音声・動画はコーデックに依存するので注意
+* 詳細は[Android Developers](http://developer.android.com/intl/ja/guide/appendix/media-formats.html)を参照
 
 #### 音声
+* MP3（基本）
+* MPEG-4
+* WAVE
+* MIDI
+* 3GPP
+* AAC
 
 #### 動画
+* MPEG-4（基本）
+* 3GPP
+* WebM
 
 #### 画像
-
-* 詳細は[Android Developers](http://developer.android.com/intl/ja/guide/appendix/media-formats.html)を参照
+* PNG（基本）
+* JPEG
+* BMP
+* GIF
+* WebP
 
 ***
 
