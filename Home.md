@@ -1,19 +1,19 @@
 # マルチメディア
 * このサンプルコードでは、アプリ内で音声ファイルや動画ファイルを扱う方法を紹介する
 * 音声については自前でUIを用意する必要があるが、動画に関してはVideoViewに任せれば良い
- * このサンプルで使用している音声・動画素材は、[NHKクリエイティブ・ライブラリー](http://www1.nhk.or.jp/creative/)から提供を受けたものである
+    * このサンプルで使用している音声・動画素材は、[NHKクリエイティブ・ライブラリー](http://www1.nhk.or.jp/creative/)から提供を受けたものである
 
 #### 確認すべきファイル
 * manifests/AndroidManifest.xml
- * アプリの属性情報
+    * アプリの属性情報
 * java/jp.ac.u_tokyo.t.utdroid_multimedia/MainActivity.java
- * ロジック
+    * ロジック
 * res/layout/activity_main.xml
- * 画面レイアウト
+    * 画面レイアウト
 * raw/aurora.mp4
- * 動画ファイル
+    * 動画ファイル
 * raw/beethoven.mp4
- * 音声ファイル
+    * 音声ファイル
 
 
 ## プロジェクト内のファイル名の制約
